@@ -226,11 +226,21 @@ No. The stored API key is masked on the settings page. Leave the API key field b
 Yes. Any server that implements the OpenAI API format works — including local runtimes and self-hosted inference stacks. For a local server, simply enter its address as the Base URL, for example `http://localhost:11434/v1`.
 
 ## Screenshots
+1. After activating the plugin, a card appears under Settings > Connectors, and a dedicated settings page is added to the menu at Settings > OpenAI Compatible API.  
 
-1. After activating the plugin, a card appears under Settings > Connectors, and a dedicated settings page is added to the menu at Settings > OpenAI Compatible API. (/assets/screenshot-1.jpg)
-2. On the plugin's configuration page, you can enter your Base URL and API Key and then hit "Save Settings". You can also define them in the wp-config.php file for more security.
+![After activating the plugin, a card appears under Settings > Connectors, and a dedicated settings page is added to the menu at Settings > OpenAI Compatible API](/assets/screenshot-1.jpg)  
+
+2. On the plugin's configuration page, you can enter your Base URL and API Key and then hit "Save Settings". You can also define them in the wp-config.php file for more security.  
+
+![On the plugin's configuration page, you can enter your Base URL and API Key and then hit "Save Settings". You can also define them in the wp-config.php file for more security](/assets/screenshot-2.jpg) 
+
 3. You can connect to any platform with an OpenAI-compatible API key and the connector's Base URL. These platforms usually give you access to many AI models from many companies.
+
+![You can connect to any platform with an OpenAI-compatible API key and the connector's Base URL. These platforms usually give you access to many AI models from many companies](/assets/screenshot-3.jpg) 
+
 4. If your Base URL and API Key are correct and your hosting server can reach the Base URL, a green "Connected" status appears on the card under Settings > Connectors.
+
+![If your Base URL and API Key are correct and your hosting server can reach the Base URL, a green "Connected" status appears on the card under Settings > Connectors](/assets/screenshot-4.jpg) 
 
 ## Changelog
 
@@ -251,17 +261,3 @@ Yes. Any server that implements the OpenAI API format works — including local 
 - Initial release.
 - Chat Completions text generation, image generation, embeddings, and text-to-speech support for OpenAI-compatible APIs.
 - Configurable API key and base URL, with settings page, constants, environment variables, and filters.
-
-## Upgrade Notice
-
-### 1.2.0
-
-Renames the plugin to AI Connector for OpenAI Compatible API and passes the WordPress.org Plugin Check. Existing settings are kept and migrated automatically.
-
-### 1.1.0
-
-Adds the Base URL field to the Connectors screen card and smarter base URL validation. Recommended update for all users.
-
-### 1.0.0
-
-Initial release.
