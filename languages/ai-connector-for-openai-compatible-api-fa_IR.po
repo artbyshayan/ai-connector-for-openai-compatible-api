@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Connector for OpenAI Compatible API\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 23:27+0000\n"
+"PO-Revision-Date: 2026-12-21 14:42+0000\n"
+"Last-Translator: admin\n"
+"Language-Team: Persian\n"
+"Language: fa-IR\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.11; wp-7.2; php-8.4.29\n"
+"X-Domain: ai-connector-for-openai-compatible-api"
+
+#. Name of the plugin
+msgid "AI Connector for OpenAI Compatible API"
+msgstr ""
+"اتصال دهنده هوش مصنوعی برای API هایی بر پایه استاندارد OpenAI Compatible API"
+
+#: src/Admin/SettingsPage.php:181
+msgid "API Key"
+msgstr "کلید API (توکن)"
+
+#: src/Admin/SettingsPage.php:143
+msgid "Base URL"
+msgstr "آدرس پایه (اندپوینت)"
+
+#: src/Admin/SettingsPage.php:237
+msgid "Configuration Methods"
+msgstr "روش دیگر برای تنظیم کلید API و آدرس پایه"
+
+#: src/Admin/SettingsPage.php:128
+msgid ""
+"Connect the WordPress AI Client to any OpenAI-compatible API. Enter the base "
+"URL and API key provided by your service."
+msgstr ""
+"اتصال دهنده‌ هوش مصنوعی بر اساس OpenAI-compatible API. آدرس پایه و کلید API "
+"را که از سرویس دهنده‌ی مورد نظر خود دریافت کرده اید و یا روی سرور خود تنظیم "
+"کرده اید را اینجا وارد نمایید. "
+
+#: src/Admin/SettingsPage.php:252
+msgid ""
+"Developers can also override the base URL and API key with the "
+"ai_connector_for_openai_compatible_base_url and "
+"ai_connector_for_openai_compatible_api_key filters."
+msgstr ""
+"توسعه‌دهندگان همچنین می‌توانند نشانی پایه (base URL) و کلید API را با "
+"فیلترهای ai_connector_for_openai_compatible_base_url و "
+"ai_connector_for_openai_compatible_api_key بازنویسی کنند."
+
+#: src/Admin/SettingsPage.php:170 src/Admin/SettingsPage.php:198
+msgid "environment variable"
+msgstr "متغیر محیطی"
+
+#: src/Admin/SettingsPage.php:170 src/Admin/SettingsPage.php:198
+msgid "filter"
+msgstr "فیلتر"
+
+#. Author URI of the plugin
+msgid ""
+"https://artbyshayan.com/?utm_source=wp-plugins&utm_campaign=plugin-"
+"uri&utm_medium=ai-connector-for-openai-compatible-api"
+msgstr ""
+"https://artbyshayan.com/?utm_source=wp-plugins&utm_campaign=plugin-"
+"uri&utm_medium=ai-connector-for-openai-compatible-api"
+
+#. URI of the plugin
+msgid ""
+"https://nojanstudio.com/?utm_source=wp-plugins&utm_campaign=plugin-"
+"uri&utm_medium=ai-connector-for-openai-compatible-api"
+msgstr ""
+"https://nojanstudio.com/?utm_source=wp-plugins&utm_campaign=plugin-"
+"uri&utm_medium=ai-connector-for-openai-compatible-api"
+
+#: src/Admin/SettingsPage.php:240
+msgid ""
+"Instead of the fields above, you can define these values in wp-config.php "
+"using constants or environment variables:"
+msgstr ""
+"به‌جای فیلدهای بالا، می‌توانید این مقادیر را در فایل wp-config.php با "
+"استفاده از ثابت‌ها (constants) یا متغیرهای محیطی (environment variables) "
+"تعریف کنید:"
+
+#: src/Admin/SettingsPage.php:215
+msgid ""
+"Leave blank to keep the currently stored key. This is the same API key shown "
+"on the Settings > Connectors screen."
+msgstr ""
+"برای حفظ کلید ذخیره‌شده فعلی، این فیلد را خالی بگذارید. این همان کلید API "
+"است که در صفحه تنظیمات > اتصال‌دهنده‌ها (Settings > Connectors) نمایش داده "
+"می‌شود."
+
+#: src/Admin/SettingsPage.php:51 src/Admin/SettingsPage.php:52 
+#: src/Admin/SettingsPage.php:107 
+#: src/Connector/OpenAiCompatibleConnector.php:91
+msgid "OpenAI Compatible API"
+msgstr "کلید API مبتنی بر استاندارد OpenAI"
+
+#. Description of the plugin
+msgid ""
+"OpenAI-compatible API connector for the WordPress AI Client, with a "
+"configurable API key and base URL."
+msgstr ""
+"اتصال‌دهنده API سازگار با استاندارد OpenAI برای عامل هوش مصنوعی وردپرس "
+"(WordPress AI Client)، با کلید API و آدرس پایه (اندپوینت) قابل تنظیم."
+
+#: src/Admin/SettingsPage.php:170 src/Admin/SettingsPage.php:198
+msgid "PHP constant"
+msgstr "متغیر ثابت PHP"
+
+#: src/Admin/SettingsPage.php:225
+msgid "Remove the stored API key"
+msgstr ""
+"حذف کلید API که قبلاً اضافه کرده اید. (کلید API قبلی به درستی ذخیره شده، اما "
+"به علت موارد امنیتی در اینجا نمایش داده نمی شود.)"
+
+#: src/Admin/SettingsPage.php:234
+msgid "Save Settings"
+msgstr "ذخیره تنظیمات"
+
+#: src/Admin/SettingsPage.php:75
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: src/Admin/SettingsPage.php:111
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شد."
+
+#. Author of the plugin
+msgid "Shayan Shahsavari | Nojan Studio"
+msgstr "شایان شهسواری | استودیو نوژن"
+
+#: src/Connector/OpenAiCompatibleConnector.php:113
+msgid ""
+"Text, image, embedding and speech generation with any OpenAI-compatible API."
+msgstr ""
+"تولید متن، تصویر، تحلیل بُرداری (embedding) و گفتار با هر API سازگار با "
+"OpenAI."
+
+#. %s: configuration source name.
+#: src/Admin/SettingsPage.php:197
+#, php-format
+msgid ""
+"The API key is currently provided by a %s and takes precedence over any key "
+"saved here."
+msgstr ""
+"کلید API در حال حاضر توسط یک %s ارائه می‌شود و بر هر کلیدی که اینجا ذخیره "
+"شده باشد اولویت دارد."
+
+#: src/Admin/SettingsPage.php:117
+msgid ""
+"The Base URL is not valid and was not saved. Enter a valid URL such as https:"
+"//api.example.com/v1."
+msgstr ""
+"نشانی پایه نامعتبر است و ذخیره نشد. یک نشانی معتبر مانند https://api.example."
+"com/v1 وارد کنید."
+
+#: src/Admin/SettingsPage.php:158
+msgid ""
+"The base URL of your OpenAI-compatible API, usually including the version "
+"path (for example https://api.example.com/v1). Requests are sent to {Base "
+"URL}/chat/completions, {Base URL}/models, and other endpoints below this URL."
+msgstr ""
+"آدرس پایه یا اندپوینت API سازگار با OpenAI شما، که معمولاً شامل مسیر نسخه "
+"است (مثلاً https://api.example.com/v1). درخواست‌ها به صورت اتوماتیک "
+"Base_URL/chat/completions و Base_URL/models و سایر نقاط پایانی (endpoints) "
+"تعریف شده در زیر این آدرس ارسال می‌شوند."
+
+#. 1: source name, 2: base URL.
+#: src/Admin/SettingsPage.php:169
+#, php-format
+msgid ""
+"The effective Base URL is currently provided by a %1$s and takes precedence: "
+"%2$s"
+msgstr ""
+"آدرس پایه مؤثر در حال حاضر توسط یک %1$s ارائه می‌شود و اولویت دارد: %2$s"
+
+#: src/Admin/SettingsPage.php:271
+msgid "You do not have permission to change these settings."
+msgstr "شما اجازه تغییر این تنظیمات را ندارید."
