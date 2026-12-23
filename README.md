@@ -1,6 +1,9 @@
 # AI Connector for OpenAI Compatible API
 
-**Contributors:** nojanstudio  
+## It is a Wordpress Plugin
+
+**Author:** [Shayan Shahsavari](https://artbyshayan.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api) | [Nojan Studio](https://nojanstudio.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api)
+**Wordpress Profile:** https://profiles.wordpress.org/nojanstudio/
 **Donate link:** https://artbyshayan.com/donate  
 **Tags:** ai, api, openai-compatible, llm, connector  
 **Requires at least:** 7.0  
