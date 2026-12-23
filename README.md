@@ -1,6 +1,6 @@
 # AI Connector for OpenAI Compatible API
 
-## It is a Wordpress Plugin
+## It is a Wordpress Plugin: Connect the WordPress AI Client to any OpenAI-compatible API — self-hosted, gateway, or third-party — with a configurable base URL and API key.
 
 **Author:** [Shayan Shahsavari](https://artbyshayan.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api) | [Nojan Studio](https://nojanstudio.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api)  
 **Wordpress Profile:** [Nojanstudio](https://profiles.wordpress.org/nojanstudio/)  
@@ -12,8 +12,6 @@
 **Requires PHP:** 7.4  
 **License:** GPL-3.0  
 **License URI:** http://www.gnu.org/licenses/gpl-3.0.txt
-
-Connect the WordPress AI Client to any OpenAI-compatible API — self-hosted, gateway, or third-party — with a configurable base URL and API key.
 
 ## Description
 
