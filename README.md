@@ -2,9 +2,9 @@
 
 ## It is a Wordpress Plugin
 
-**Author:** [Shayan Shahsavari](https://artbyshayan.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api) | [Nojan Studio](https://nojanstudio.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api)
-**Wordpress Profile:** https://profiles.wordpress.org/nojanstudio/
-**Donate link:** https://artbyshayan.com/donate  
+**Author:** [Shayan Shahsavari](https://artbyshayan.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api) | [Nojan Studio](https://nojanstudio.com/?utm_source=wp-plugins&utm_campaign=plugin-github&utm_medium=ai-connector-for-openai-compatible-api)  
+**Wordpress Profile:** [Nojanstudio](https://profiles.wordpress.org/nojanstudio/)  
+**Donate link:** [Artbyshayan](https://artbyshayan.com/donate)  
 **Tags:** ai, api, openai-compatible, llm, connector  
 **Requires at least:** 7.0  
 **Tested up to:** 7.2  
